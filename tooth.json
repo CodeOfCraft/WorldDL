@@ -8,7 +8,8 @@
     "description": "Save received Minecraft Bedrock client chunks as a local world",
     "tags": [
       "platform:levilamina",
-      "type:mod"
+      "type:mod",
+      "utility"
     ],
     "avatar_url": "https://raw.githubusercontent.com/CodeOfCraft/WorldDL/main/logo.png"
   },
