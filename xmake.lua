@@ -4,7 +4,7 @@ set_xmakever("3.0.0")
 add_repositories("levimc-repo https://github.com/LiteLDev/xmake-repo.git")
 
 -- Keep these in sync with tooth.json; the CI workflows verify the pairing.
-local MOD_VERSION    = "0.1.0"
+local MOD_VERSION    = "0.1.1"
 local LOADER_VERSION = "26.60.14"
 
 option("target_type")
