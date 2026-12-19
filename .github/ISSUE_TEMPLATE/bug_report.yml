@@ -36,14 +36,14 @@ body:
   - type: input
     attributes:
       label: Minecraft Bedrock Client Version / 基岩版客户端版本
-      description: "Supported client: 1.26.51. This mod does not run on BDS."
+      description: "Supported client: 26.60.5. This mod does not run on BDS."
     validations:
       required: true
 
   - type: input
     attributes:
       label: LeviLamina Version
-      description: "Supported version: 26.51.6, client variant."
+      description: "Supported version: 26.60.14, client build."
     validations:
       required: true
 

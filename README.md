@@ -13,9 +13,9 @@ A Windows x64 Minecraft Bedrock client mod that saves received chunks as a local
 | Component | Supported version |
 | --- | --- |
 | Platform | Windows x64, Bedrock client |
-| Minecraft Bedrock | 1.26.51 |
-| LeviLamina | 26.51.6, client |
-| Engine data | `bedrockdata 26.51.1-client.7` |
+| Minecraft Bedrock | 26.60.5 (LeviLauncher `1.26.60.05`) |
+| LeviLamina | 26.60.14, client |
+| Engine data | `bedrockdata 26.60.5-client.22` |
 | WorldDL | 0.1.0 |
 
 Java Edition, mobile clients, and Bedrock Dedicated Server (BDS) are unsupported. A Minecraft update needs matching LeviLamina dependencies and a review of the engine interfaces; changing the manifest alone is not enough.

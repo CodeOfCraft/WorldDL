@@ -13,9 +13,9 @@
 | 组件 | 支持版本 |
 | --- | --- |
 | 平台 | Windows x64，基岩版客户端 |
-| Minecraft 基岩版 | 1.26.51 |
-| LeviLamina | 26.51.6，client |
-| 引擎数据 | `bedrockdata 26.51.1-client.7` |
+| Minecraft 基岩版 | 26.60.5（LeviLauncher `1.26.60.05`） |
+| LeviLamina | 26.60.14，client |
+| 引擎数据 | `bedrockdata 26.60.5-client.22` |
 | WorldDL | 0.1.0 |
 
 不支持 Java 版、移动端或基岩版专用服务器（BDS）。升级 Minecraft 时，需要同步升级 LeviLamina 依赖并核对引擎接口，只修改 manifest 的版本号是不够的。

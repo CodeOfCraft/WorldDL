@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Update the client target to Minecraft Bedrock 26.60.5 and LeviLamina 26.60.14.
 - Coalesce subchunk loading notifications and limit normal tick capture with a time budget.
 - Combine queued snapshots into synchronous LevelDB batches and drain only on queue pressure or final saves.
 - Report snapshot write and batch counts in download status.
